@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="ru.oneme.app" />
+        <package android:name="com.vkontakte.android" />
+        <package android:name="ru.sberbankmobile" />
+        <package android:name="ru.mkb.mobile" />
+        <package android:name="ru.vk.store" />
+        <package android:name="ru.rostel" />
+        <package android:name="ru.ozon.app.android" />
+        <package android:name="ru.yandex.searchplugin" />
+    </queries>
+    <application android:label="Держава" android:allowBackup="false" android:icon="@drawable/seal"
+        android:theme="@android:style/Theme.Material.NoActionBar" android:usesCleartextTraffic="false">
+        <activity android:name=".HomeActivity" android:exported="true" android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
